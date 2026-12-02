@@ -79,3 +79,5 @@ print (mostrar_perfil(nom="sofia", edat=21, grau="telecos"))
 # Exercici 7: Reconvertir exercicis anteriors
 # Torna a l'exercici del factorial (while) i del màxim d'una llista (for)
 # i converteix-los en funcions que retornin el resultat.
+
+
