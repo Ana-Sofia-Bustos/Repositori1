@@ -12,4 +12,7 @@ print (numero3)
 
 # 3️⃣ Crea una funció que rebi una tupla amb números i retorni una tupla nova amb els números ordenats de menor a major.
 def tuplanova(tupla =(3,6,8,1,4,6,9)):
-    tupla.
+    nova = tuple(sorted(tupla)) # ordena la tupla tuple (sorted(tupla))
+    return nova
+resultat = tuplanova()
+print (resultat)
