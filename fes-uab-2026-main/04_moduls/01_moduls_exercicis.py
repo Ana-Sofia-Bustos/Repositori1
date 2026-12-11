@@ -13,15 +13,45 @@ x = 3.0
 y = 4.0
 # TODO: escriu les importacions i els càlculs.
 
+def mesura ():
+    import math
+    x = 3.0
+    y = 4.0
+    if x == 0.0 and y == 0.0:
+        print (0.0)
+    else:
+        magnitud = (math.sqrt(x * x + y * y))
+        print (magnitud)
+mesura ()
+    
+
 # Exercici 2 - Bàsic. Conversions reutilitzables
 # Importa conversions amb l'àlies conv i utilitza les seves funcions.
 # Converteix cada temperatura a kelvins i cada tensió a volts.
 # Entrades següents. Sortides esperades en el mateix ordre:
 # [263.15, 273.15, 298.15] i [0.0, 3.3, 5.0].
 # Amb una llista buida, el resultat corresponent ha de ser [].
+#temperatures = [-10.0, 0.0, 25.0] 
+#tensions_mv = [0, 3300, 5000]
+# TODO: obtén i mostra dues llistes amb les conversions.
+
+
+
+import conversions as conv
 temperatures = [-10.0, 0.0, 25.0]
 tensions_mv = [0, 3300, 5000]
-# TODO: obtén i mostra dues llistes amb les conversions.
+kelvin = []
+volts = []
+for temp in temperatures:
+    conv.celsius_a_kelvin(temp)
+    kelvin.append(conv.celsius_a_kelvin(temp))
+for mv in tensions_mv:
+    conv.milivolts_a_volts(mv)
+    volts.append(conv.milivolts_a_volts(mv))
+print (kelvin)
+print (volts)
+
+
 
 # Exercici 3 - Intermedi. Resum d'una xarxa de sensors
 # Importa únicament mitjana del mòdul sensors.
